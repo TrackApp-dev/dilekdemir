@@ -156,13 +156,23 @@ npx wrangler dev
 
 Alan adı bağlandığında yapılacaklar:
 
-1. Cloudflare projesinde **Custom domains** sekmesinden alan adını ekleyin
-   (HTTPS otomatik gelir).
-2. [`lib/site.ts`](lib/site.ts) içindeki `url` alanını canlı adrese çevirin —
-   metadata, sitemap ve JSON-LD bu değeri kullanır.
-3. İkinci alan adını (`dilekdemir.net`) ana adrese **301** ile yönlendirin;
-   ikisinin de indekslenmesi SEO'yu böler.
+Alan adı: **dilekdemir.net** (Hostinger'de kayıtlı, DNS yönetimi Cloudflare'de).
+Workers'a özel alan adı bağlanabilmesi için alan adının nameserver'ları
+Cloudflare'i göstermek zorundadır.
+
+1. Cloudflare'de **Add a site** ile alan adını ekleyin ve Hostinger panelinden
+   nameserver'ları Cloudflare'inkilerle değiştirin. Mevcut MX (e-posta)
+   kayıtlarının taşındığını doğrulayın.
+2. Worker ayarlarında **Domains & Routes → Add → Custom domain** ile
+   `dilekdemir.net` ve `www.dilekdemir.net` adreslerini bağlayın; SSL otomatik
+   oluşturulur.
+3. Tek bir ana adres bırakın: `www` alt alan adını bir **Redirect Rule** ile
+   apex adrese **301** yönlendirin ve `workers.dev` adresini kapatın. Aynı
+   sitenin birden fazla adresten yayınlanması SEO'yu böler.
 4. Google Search Console'a `sitemap.xml` adresini gönderin.
+
+`lib/site.ts` içindeki `url` alanı canlı alan adını tutar; yeni bir alan adına
+geçilirse yalnızca bu satır değişir.
 
 ### Statik dışa aktarmanın getirdiği iki kısıt
 

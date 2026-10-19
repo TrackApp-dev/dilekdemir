@@ -12,9 +12,12 @@ export const siteConfig = {
   description:
     "Dilek Demir — Psikolojik Danışman. Çocuklar, ergenler ve yetişkinlerle Bilişsel Davranışçı Terapi ve Çocuk Merkezli Oyun Terapisi temelli psikolojik danışmanlık; ebeveyn görüşmeleri. Gebze ve Tuzla'da yüz yüze, ayrıca online görüşme.",
 
-  url: "https://dilek-demir.com",
-  /** Alternatif alan adı (301 yönlendirme için) */
-  alternateUrl: "https://dilekdemir.net",
+  /**
+   * Canlı alan adı. Canonical etiketler, sitemap, robots.txt, Open Graph
+   * görseli ve JSON-LD şemaları bu değerden üretilir — sonundaki eğik çizgisiz
+   * ve tek biçimli (www'suz) olmalıdır.
+   */
+  url: "https://dilekdemir.net",
   locale: "tr_TR",
 
   contact: {

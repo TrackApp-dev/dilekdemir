@@ -52,7 +52,7 @@ export const siteConfig = {
   ],
 
   social: {
-    instagram: "", // TODO: Instagram adresi eklenecek
+    instagram: "https://www.instagram.com/psk.dan.dilekdemir/",
     linkedin: "https://www.linkedin.com/in/dilek-demir-903941230/",
   },
 } as const;

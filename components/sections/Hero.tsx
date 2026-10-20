@@ -20,7 +20,7 @@ export function Hero() {
         <div>
           <p className="animate-rise inline-flex items-center gap-2 rounded-full border border-sage-200 bg-white/80 px-4 py-2 text-xs font-semibold tracking-[0.12em] text-sage-700 uppercase">
             <span aria-hidden className="size-1.5 rounded-full bg-sage-400" />
-            Çocuk · Ergen · Yetişkin · Ebeveyn Danışmanlığı
+            Çocuk · Ergen · Yetişkin Danışmanlığı
           </p>
 
           <h1 className="mt-6 font-display text-[2.15rem] leading-[1.14] font-semibold text-balance sm:text-[2.75rem] sm:leading-[1.12] lg:text-[2.9rem]">

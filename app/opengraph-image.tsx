@@ -64,7 +64,7 @@ export default function OpengraphImage() {
             Kendinizi anlamaya, yaşamınıza yeni bir gözle bakmaya alan açın
           </span>
           <span style={{ marginTop: 26, fontSize: 28, color: "#4B5563" }}>
-            Çocuk · Ergen · Yetişkin · Ebeveyn Danışmanlığı
+            Çocuk · Ergen · Yetişkin Danışmanlığı
           </span>
         </div>
 

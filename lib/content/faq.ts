@@ -1,55 +1,90 @@
 export type FaqItem = {
   question: string;
   answer: string;
-  /** Ana sayfada gösterilecek mi */
+  /** Ana sayfada ve randevu sayfasında gösterilecek mi */
   featured?: boolean;
 };
+
+export const faqIntro =
+  "Psikolojik danışmanlık sürecine başlamadan önce merak edebileceğiniz soruların yanıtlarını burada bulabilirsiniz.";
 
 export const faqItems: FaqItem[] = [
   {
     question: "İlk görüşme nasıl gerçekleşir?",
     answer:
-      "İlk görüşme bir tanışma ve değerlendirme görüşmesidir. Çocuk ve ergen danışmanlığında bu görüşme genellikle yalnızca ebeveynlerle yapılır; sizi buraya getiren konuyu, çocuğunuzun gelişim öyküsünü ve ailenin işleyişini dinlerim. Görüşmenin sonunda nasıl bir yol izleyebileceğimizi birlikte konuşuruz. Süreci başlatma kararı tamamen size aittir.",
+      "İlk görüşmede sizi buraya getiren konuları, beklentilerinizi ve ihtiyaçlarınızı birlikte ele alırız. Kendinizi rahatça ifade edebileceğiniz, yargılanmadığınız bir alan oluşturmaya önem veririm. Görüşmenin sonunda danışmanlık sürecinin ihtiyaçlarınıza uygunluğunu ve nasıl ilerleyebileceğimizi birlikte değerlendiririz.",
     featured: true,
   },
   {
     question: "Seanslar ne kadar sürer ve hangi sıklıkta yapılır?",
     answer:
-      "Görüşmeler ortalama 45–50 dakikadır ve genellikle haftada bir gerçekleştirilir. Sürecin ilerleyen aşamalarında ihtiyaca göre görüşme sıklığı seyreltilebilir. Toplam süre; başvuru nedenine, çocuğun yaşına ve ailenin sürece katılımına göre değişir. Standart bir seans sayısı vermek doğru olmaz; bunu süreç içinde birlikte değerlendiririz.",
+      "Seans süresi ve görüşme sıklığı; danışanın yaşına, ihtiyaçlarına ve çalışılan konuya göre değişebilir. Genellikle bireysel görüşmeler 45–50 dakika sürer. Görüşmeler çoğunlukla haftalık planlanır; ancak sıklık, sürecin ihtiyaçlarına göre birlikte değerlendirilir.",
     featured: true,
   },
   {
     question: "Online görüşme yapılabiliyor mu?",
     answer:
-      "Evet. Ebeveyn danışmanlığı ve ergen görüşmeleri online olarak yürütülebilir. Küçük yaş grubundaki çocuklarda oyun ve etkileşim temelli çalışma gerektiği için yüz yüze görüşme önerilir. Online görüşmeler güvenli bir görüntülü görüşme platformu üzerinden yapılır ve yüz yüze görüşmelerle aynı gizlilik ilkelerine tabidir.",
+      "Online görüşme olanağı, başvuru nedenine ve danışanın ihtiyaçlarına göre değerlendirilir. Uygun olduğu durumlarda gizliliğin korunabildiği, sakin ve özel bir ortamdan görüşmeye katılmak önemlidir. Uygunluk ve teknik koşullar ilk iletişim sırasında netleştirilebilir.",
     featured: true,
   },
   {
     question: "Çocuk danışmanlığı hangi yaş gruplarını kapsar?",
     answer:
-      "Çocuk danışmanlığı yaklaşık 4–12 yaş aralığını, ergen danışmanlığı ise 12–18 yaş aralığını kapsar. Bu aralıklar keskin sınırlar değildir; çocuğun gelişim düzeyine göre yöntem belirlenir. Ebeveyn ve aile danışmanlığında ise yaş sınırı yoktur.",
+      "Çocuklarla yürütülen çalışmalar çocuğun gelişim dönemine ve bireysel ihtiyaçlarına göre şekillenir. Duyguları ifade etme, davranışsal güçlükler, uyum sorunları, sosyal ilişkiler ve aile içi iletişim gibi konular ele alınabilir. Sürece, çocuğun ihtiyaçlarına uygun yöntemler ve gerekli durumlarda ebeveyn görüşmeleri eşlik eder.",
+  },
+  {
+    question: "Çocuğum için danışmanlık süreci nasıl ilerler?",
+    answer:
+      "Çocuklarla çalışırken öncelikle ebeveynlerden çocuğun gelişimi, yaşam koşulları ve başvuru nedeni hakkında bilgi alınır. Ardından çocuğun yaşına ve ihtiyaçlarına uygun bir çalışma planı oluşturulur. Süreçte çocuğun kendini güvende hissetmesi, duygularını ifade edebilmesi ve aileyle iş birliği temel öneme sahiptir.",
+  },
+  {
+    question: "Ebeveynlerin görüşmelere katılması gerekir mi?",
+    answer:
+      "Çocuğun ihtiyaçlarına ve çalışmanın niteliğine bağlı olarak ebeveyn görüşmeleri sürecin bir parçası olabilir. Bu görüşmeler, çocuğun davranışlarını ve ihtiyaçlarını daha iyi anlamaya, evde uygulanabilecek destekleyici yaklaşımlar geliştirmeye yardımcı olur. Çocuğun mahremiyeti ve gelişimsel ihtiyaçları da gözetilir.",
+  },
+  {
+    question: "Ergen danışmanlığında gizlilik nasıl sağlanır?",
+    answer:
+      "Ergenin kendini rahatça ifade edebilmesi ve danışmanlık ilişkisine güven duyabilmesi önemlidir. Görüşmelerde gizlilik ilkesi gözetilir; ergen ve ebeveynlerle gizliliğin sınırları sürecin başında yaşa uygun biçimde konuşulur. Güvenlik riski veya yasal bildirim yükümlülüğü doğuran durumlarda gerekli adımlar atılır.",
+  },
+  {
+    question: "Yetişkin danışmanlığında hangi konular ele alınabilir?",
+    answer:
+      "Kaygı, stres, duygu düzenleme, ilişkilerde yaşanan güçlükler, benlik algısı, yaşam geçişleri ve günlük yaşamı etkileyen düşünce ve davranış örüntüleri gibi konular üzerinde çalışılabilir. Görüşmelerin içeriği, kişinin ihtiyaçları ve birlikte belirlenen hedefler doğrultusunda şekillenir.",
+  },
+  {
+    question: "Görüşmelerde anlattıklarım gizli tutulur mu?",
+    answer:
+      "Danışmanlık sürecinde paylaştığınız bilgiler gizlilik ilkesi çerçevesinde korunur. Bununla birlikte, kendinize veya bir başkasına yönelik ciddi güvenlik riski ya da mevzuat gereği bildirim yükümlülüğü bulunan durumlar gibi istisnalar olabilir. Gizliliğin kapsamı ve sınırları sürecin başlangıcında açıklanır.",
     featured: true,
   },
   {
-    question: "Çocuğumun anlattıkları bana aktarılıyor mu?",
+    question: "Bilişsel Davranışçı Terapi (BDT) nedir?",
     answer:
-      "Danışmanlıkta gizlilik temel ilkedir ve bu ilke çocuklar için de geçerlidir. Görüşmelerin içeriği birebir aktarılmaz; bunun yerine sürecin gidişatı, çocuğunuzun ihtiyaçları ve size düşen roller hakkında düzenli geri bildirim veririm. Çocuğun ya da bir başkasının güvenliğini ilgilendiren durumlar gizliliğin istisnasıdır ve bu istisna ilk görüşmede açıkça paylaşılır.",
+      "Bilişsel Davranışçı Terapi; düşünceler, duygular ve davranışlar arasındaki ilişkileri anlamaya odaklanan, yapılandırılmış ve bilimsel araştırmalarla desteklenen bir terapi yaklaşımıdır. Kişinin zorlandığı durumları fark etmesine, düşünce ve davranış örüntülerini değerlendirmesine ve günlük yaşamında yeni baş etme yolları geliştirmesine yardımcı olmayı amaçlar. Uygun yaklaşım, kişinin ihtiyaçlarına göre değerlendirilir.",
+  },
+  {
+    question: "Oyun terapisi nedir?",
+    answer:
+      "Oyun terapisi, çocukların kendilerini oyun aracılığıyla ifade etmelerine ve duygusal yaşantılarını anlamlandırmalarına alan açan bir çalışma biçimidir. Çocuğun gelişimsel özelliklerine ve ihtiyacına göre yapılandırılır. Oyun temelli her çalışma, tek başına oyun terapisi olarak değerlendirilmez; kullanılacak yöntemin niteliği ve uygunluğu ayrıca belirlenir.",
+  },
+  {
+    question: "Kaç seans sürmesi gerekir?",
+    answer:
+      "Danışmanlık sürecinin toplam süresi için herkes için geçerli sabit bir sayı yoktur. Süre; başvuru konusu, ihtiyaçlar, belirlenen hedefler ve süreçteki ilerlemeye göre değişebilir. Süreç boyunca hedefler ve ilerleme belirli aralıklarla birlikte değerlendirilir.",
+  },
+  {
+    question:
+      "Psikolojik danışmanlığa başlamak için ciddi bir sorun yaşıyor olmam gerekir mi?",
+    answer:
+      "Hayır. Psikolojik danışmanlık yalnızca yoğun güçlükler yaşandığında başvurulan bir süreç değildir. Kendinizi daha iyi anlamak, duygularınızı düzenlemek, ilişkilerinizi değerlendirmek veya yaşamınızdaki değişimlere uyum sağlamak için de destek alabilirsiniz.",
     featured: true,
   },
   {
-    question: "Psikolojik danışman, psikolog ve psikiyatrist arasındaki fark nedir?",
+    question: "Randevu almak için ne yapmalıyım?",
     answer:
-      "Psikolojik danışmanlar, gelişimsel ve önleyici bir yaklaşımla bireyin uyum, ilişki ve gelişim alanlarında çalışır. Psikiyatristler tıp doktorudur; tanı koyar ve ilaç tedavisi düzenleyebilir. Danışmanlık süreci tıbbi tanı ya da ilaç tedavisi içermez; gerekli görüldüğünde uygun uzmana yönlendirme yapılır.",
-  },
-  {
-    question: "Randevumu iptal etmem gerekirse ne yapmalıyım?",
-    answer:
-      "Randevunuzu en az 24 saat önce bildirmeniz durumunda ücretsiz olarak erteleyebiliriz. Bu süreden sonra yapılan iptallerde görüşme yapılmış sayılır. Bu uygulama, randevu saatinin başka bir danışana açılabilmesi içindir.",
-  },
-  {
-    question: "Görüşmeler için nasıl hazırlanmalıyım?",
-    answer:
-      "Özel bir hazırlık gerekmez. Aklınıza gelen soruları not almanız ve varsa okuldan gelen geri bildirimleri, daha önce alınmış raporları getirmeniz süreci hızlandırır. Çocuğunuza görüşmeyi anlatırken “konuşmayı seven, oyun oynayan bir yetişkinle tanışacağız” gibi yaşına uygun ve tehditkâr olmayan bir dil kullanmanız yeterlidir.",
+      "İletişim bölümünden benimle iletişime geçerek başvuru nedeninizi ve uygun olduğunuz zamanları paylaşabilirsiniz. İlk iletişimde görüşme biçimi, uygunluk ve randevu koşulları hakkında bilgi verilir.",
+    featured: true,
   },
 ];
 

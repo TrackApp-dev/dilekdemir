@@ -4,7 +4,7 @@ import { PageHero } from "@/components/sections/PageHero";
 import { FaqSection } from "@/components/sections/FaqSection";
 import { AppointmentCta } from "@/components/sections/AppointmentSection";
 import { JsonLd } from "@/components/ui/JsonLd";
-import { faqItems } from "@/lib/content/faq";
+import { faqIntro, faqItems } from "@/lib/content/faq";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbSchema, faqSchema, graph } from "@/lib/schema";
 
@@ -28,7 +28,7 @@ export default function FaqPage() {
       <PageHero
         eyebrow="S.S.S."
         title="Sık sorulan sorular"
-        description="İlk adımı atmadan önce merak edilenleri burada topladım. Aradığınız yanıtı bulamazsanız bana yazmanız yeterli."
+        description={faqIntro}
         breadcrumbs={[{ name: "Sık Sorulan Sorular", href: "/sss" }]}
       />
 

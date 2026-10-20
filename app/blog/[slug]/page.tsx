@@ -146,11 +146,11 @@ export default async function BlogPostPage({ params }: Params) {
               <p className="text-sm leading-relaxed text-ink-soft">
                 <strong className="font-semibold text-ink">Not:</strong> Bu yazı
                 genel bilgilendirme amaçlıdır ve bireysel danışmanlığın yerine
-                geçmez. Çocuğunuza ya da ailenize özel bir durum için görüşmek
-                isterseniz bir ön görüşme planlayabiliriz.
+                geçmez. Size ya da çocuğunuza özel bir durum için görüşmek
+                isterseniz iletişime geçebilirsiniz.
               </p>
               <Button href="/randevu" className="mt-6">
-                Ön Görüşme Planla
+                Randevu Talebi Oluştur
                 <ArrowRightIcon className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
               </Button>
             </div>

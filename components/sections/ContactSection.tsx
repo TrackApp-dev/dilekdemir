@@ -86,7 +86,7 @@ export function ContactSection({ tone = "white" }: { tone?: "white" | "default" 
           <Reveal delay={0.24}>
             <Card>
               <h3 className="flex items-center gap-2 font-display text-base font-semibold">
-                <ClockIcon className="size-5 text-sage-500" />
+                <ClockIcon className="size-5 text-sage-600" />
                 Çalışma saatleri
               </h3>
               <dl className="mt-4 space-y-2.5 text-sm">

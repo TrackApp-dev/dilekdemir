@@ -11,7 +11,7 @@ import { breadcrumbSchema, faqSchema, graph } from "@/lib/schema";
 export const metadata: Metadata = buildMetadata({
   title: "Randevu Al",
   description:
-    "Çocuk, ergen, yetişkin ve ebeveyn danışmanlığı için ön görüşme randevusu oluşturun. Gebze ve Tuzla'da yüz yüze, ayrıca online görüşme seçeneği.",
+    "Çocuk, ergen ve yetişkin psikolojik danışmanlığı için randevu talebi oluşturun. Gebze ve Tuzla'da yüz yüze, ayrıca online görüşme seçeneği.",
   path: "/randevu",
 });
 
@@ -28,7 +28,7 @@ export default function AppointmentPage() {
       <PageHero
         eyebrow="Randevu"
         title="Randevu talebi oluşturun"
-        description="Randevu talebinizi e-posta ile iletebilirsiniz. İlk görüşme, birlikte çalışıp çalışmayacağımıza karar vermeniz içindir; bir süreç başlatma taahhüdü anlamına gelmez."
+        description="Başvuru nedeninizi ve uygun olduğunuz zamanları e-posta ile iletebilirsiniz. İlk görüşmede ihtiyaçlarınızı birlikte ele alır, sürecin size uygunluğunu birlikte değerlendiririz."
         breadcrumbs={[{ name: "Randevu", href: "/randevu" }]}
       />
 

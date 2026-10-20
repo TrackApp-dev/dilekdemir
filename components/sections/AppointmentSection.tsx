@@ -14,9 +14,9 @@ import {
 import { hasPhone, locationLabel, serviceAreaLabel, siteConfig } from "@/lib/site";
 
 const expectations = [
-  "İlk görüşme bir tanışmadır; hemen bir sürece başlamak zorunda değilsiniz.",
-  "Çocuklarla yürütülen süreçlerde ilk görüşme genellikle yalnızca ebeveynlerle yapılır.",
-  "Görüşmenin sonunda nasıl ilerleyebileceğimizi birlikte değerlendiririz.",
+  "Sizi buraya getiren konuları, beklentilerinizi ve ihtiyaçlarınızı birlikte ele alırız.",
+  "Kendinizi rahatça ifade edebileceğiniz, yargılanmadığınız bir alan oluşturmaya önem veririm.",
+  "Görüşmenin sonunda sürecin ihtiyaçlarınıza uygunluğunu birlikte değerlendiririz.",
 ];
 
 export function AppointmentSection() {
@@ -41,7 +41,7 @@ export function AppointmentSection() {
                 {expectations.map((item) => (
                   <li key={item} className="flex gap-3 text-sm leading-relaxed text-ink-soft">
                     <CheckIcon
-                      className="mt-0.5 size-4 shrink-0 text-sage-500"
+                      className="mt-0.5 size-4 shrink-0 text-sage-600"
                       strokeWidth={2.2}
                     />
                     <span>{item}</span>
@@ -58,14 +58,14 @@ export function AppointmentSection() {
               </h3>
               <ul className="mt-5 space-y-3.5">
                 {[
-                  "Görüşmenin kimin için planlandığı (çocuk, ergen, yetişkin ya da ebeveyn görüşmesi)",
+                  "Görüşmenin kimin için planlandığı (çocuk, ergen ya da yetişkin)",
                   "Kısaca başvuru nedeniniz",
                   "Yüz yüze mi, online mı tercih ettiğiniz",
                   "Size uygun gün ve saat aralıkları",
                 ].map((item) => (
                   <li key={item} className="flex gap-3 text-sm leading-relaxed text-ink-soft">
                     <CheckIcon
-                      className="mt-0.5 size-4 shrink-0 text-sage-500"
+                      className="mt-0.5 size-4 shrink-0 text-sage-600"
                       strokeWidth={2.2}
                     />
                     <span>{item}</span>
@@ -104,7 +104,7 @@ export function AppointmentSection() {
           <Reveal delay={0.16}>
             <Card>
               <h3 className="flex items-center gap-2 font-display text-lg font-semibold">
-                <ClockIcon className="size-5 text-sage-500" />
+                <ClockIcon className="size-5 text-sage-600" />
                 Çalışma saatleri
               </h3>
               <dl className="mt-5 space-y-3">
@@ -120,7 +120,7 @@ export function AppointmentSection() {
               </dl>
 
               <div className="mt-6 flex items-start gap-3 rounded-2xl bg-sage-50 p-5">
-                <MapPinIcon className="mt-0.5 size-4 shrink-0 text-sage-500" />
+                <MapPinIcon className="mt-0.5 size-4 shrink-0 text-sage-600" />
                 <p className="text-sm leading-relaxed text-ink-soft">
                   Yüz yüze görüşmeler <strong className="font-medium text-ink">{serviceAreaLabel}</strong>{" "}
                   ilçelerinde yapılmaktadır ({locationLabel}). Online görüşme de
@@ -149,7 +149,7 @@ export function AppointmentCta() {
               className="absolute inset-0 opacity-90"
               style={{
                 backgroundImage:
-                  "radial-gradient(36rem 20rem at 15% 0%, rgba(127,175,154,0.55), transparent 60%), radial-gradient(30rem 18rem at 88% 100%, rgba(184,219,201,0.35), transparent 62%)",
+                  "radial-gradient(36rem 20rem at 15% 0%, rgba(155,199,117,0.55), transparent 60%), radial-gradient(30rem 18rem at 88% 100%, rgba(192,221,166,0.35), transparent 62%)",
               }}
             />
             <div className="relative mx-auto max-w-2xl">
@@ -157,8 +157,9 @@ export function AppointmentCta() {
                 Emin olmasanız bile, konuşmakla başlayabiliriz
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-sage-100">
-                Doğru zamanı beklemek yerine bir ön görüşme yapmak çoğu zaman en
-                kolay ilk adımdır. Karar her aşamada sizindir.
+                Psikolojik danışmanlık için yoğun bir güçlük yaşıyor olmanız
+                gerekmez. İlk adım çoğu zaman yalnızca konuşmaktır; karar her
+                aşamada sizindir.
               </p>
               <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <Button href="/randevu" variant="white" size="lg">

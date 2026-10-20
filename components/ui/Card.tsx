@@ -11,7 +11,9 @@ type CardProps = {
 
 const toneClass = {
   white: "border-sage-200/80 bg-white",
-  accent: "border-sage-700 bg-sage-600 text-white",
+  // Koyu vurgu kartı: üzerindeki beyaz ve sage-100 metinler AA eşiğini geçsin
+  // diye 600 yerine 700 kullanılır (beyaz/700 = 6.19, sage-100/700 = 5.64).
+  accent: "border-sage-800 bg-sage-700 text-white",
 } as const;
 
 export function Card({ className, interactive = false, tone = "white", children }: CardProps) {

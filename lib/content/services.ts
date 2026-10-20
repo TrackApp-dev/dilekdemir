@@ -1,4 +1,4 @@
-export type ServiceIconName = "child" | "teen" | "adult" | "parent";
+export type ServiceIconName = "child" | "teen" | "adult";
 
 export type Service = {
   slug: string;
@@ -82,28 +82,6 @@ export const services: Service[] = [
       "Düşünce, duygu ve davranış arasındaki bağın birlikte incelenmesi",
       "İhtiyaç ve hedefler doğrultusunda yapılandırılan bir süreç",
       "Günlük yaşamda kullanılabilecek baş etme yolları",
-    ],
-  },
-  {
-    slug: "ebeveyn-gorusmeleri",
-    title: "Ebeveyn Görüşmeleri",
-    summary:
-      "Çocuğun yaşadığı güçlükleri ve ihtiyaçlarını anlamaya, ebeveyn-çocuk ilişkisini desteklemeye ve günlük yaşamdaki yaklaşımları birlikte değerlendirmeye yönelik görüşmeler.",
-    intro:
-      "Bazen çocuğun değil, ebeveynin bir alana ihtiyacı vardır. Ebeveyn görüşmelerinde çocuğun davranışını birlikte okur, ailedeki yaklaşım farklılıklarını konuşur ve günlük yaşamda uygulanabilir bir yol haritası oluştururuz. Bu görüşmeler çocuğun sürece dahil olmasını gerektirmez; çocukla yürütülen bir sürecin parçası olarak da planlanabilir.",
-    icon: "parent",
-    topics: [
-      "Çocuğun ihtiyaçlarını ve davranışını anlamlandırma",
-      "Ebeveyn-çocuk ilişkisini destekleme",
-      "Sınırlar ve tutarlılık",
-      "Günlük yaşamdaki yaklaşımları gözden geçirme",
-      "Ailedeki tutum farklılıkları",
-      "Gelişim dönemine uygun beklenti kurma",
-    ],
-    outcomes: [
-      "Evde ortak ve tutarlı bir ebeveynlik dili",
-      "Davranış yerine ihtiyaca odaklanan bir bakış",
-      "Süreç boyunca düzenli geri bildirim",
     ],
   },
 ];

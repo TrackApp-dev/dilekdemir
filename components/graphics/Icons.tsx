@@ -49,20 +49,10 @@ export const AdultIcon = (p: IconProps) => (
   </Icon>
 );
 
-export const ParentIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <circle cx="8.5" cy="6.5" r="2.9" />
-    <path d="M3.5 20.5v-1.3a5 5 0 0 1 10 0v1.3" />
-    <circle cx="17.5" cy="11.5" r="2.1" />
-    <path d="M14 20.5v-1a3.5 3.5 0 0 1 7 0v1" />
-  </Icon>
-);
-
 const serviceIcons: Record<ServiceIconName, (p: IconProps) => React.JSX.Element> = {
   child: ChildIcon,
   teen: TeenIcon,
   adult: AdultIcon,
-  parent: ParentIcon,
 };
 
 export function ServiceIcon({ name, ...props }: { name: ServiceIconName } & IconProps) {

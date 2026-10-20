@@ -7,14 +7,14 @@ import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { ChevronDownIcon } from "@/components/graphics/Icons";
-import type { FaqItem } from "@/lib/content/faq";
+import { faqIntro, type FaqItem } from "@/lib/content/faq";
 import { cn } from "@/lib/utils";
 
 export function FaqSection({
   items,
   tone = "default",
   title = "Sık sorulan sorular",
-  description = "Aklınıza takılanları önceden yanıtlamak, ilk adımı atmayı kolaylaştırır. Burada bulamadığınız her soru için bana yazabilirsiniz.",
+  description = faqIntro,
   withHeading = true,
 }: {
   items: FaqItem[];

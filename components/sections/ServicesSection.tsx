@@ -23,9 +23,9 @@ export function ServicesSection({
         description="Her danışmanlık süreci; yaşanan güçlükler, bireysel ihtiyaçlar ve görüşmelerde birlikte belirlenen hedefler doğrultusunda şekillenir."
       />
 
-      <div className="mx-auto mt-14 grid max-w-5xl gap-6 sm:grid-cols-2">
+      <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((service, index) => (
-          <Reveal key={service.slug} delay={(index % 2) * 0.07}>
+          <Reveal key={service.slug} delay={(index % 3) * 0.07}>
             <ServiceCard service={service} className="h-full" />
           </Reveal>
         ))}

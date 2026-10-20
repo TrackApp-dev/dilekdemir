@@ -6,53 +6,48 @@ export type ProcessStep = {
   details: string[];
 };
 
+/**
+ * Süreç adımları.
+ *
+ * Not: Bilinçli olarak bir "ön görüşme" adımı yoktur. Ayrı bir ön görüşme
+ * basamağı listelemek, danışan adayında "bunu yapmazsam eksik kalır" hissi
+ * yaratıyordu; ilk temas zaten iletişim bölümü üzerinden kuruluyor.
+ */
 export const processSteps: ProcessStep[] = [
   {
     step: "01",
-    title: "Ön Görüşme",
-    duration: "45 – 50 dk",
+    title: "Değerlendirme Seansları",
+    duration: "1 – 3 görüşme",
     description:
-      "Tanışma görüşmesidir. Sizi buraya getiren konuyu, ailenin işleyişini ve beklentilerinizi dinlerim.",
+      "Yetişkinler için kişinin ve sorunun öyküsünün alındığı, terapiden beklentilerin konuşulduğu görüşmelerdir. Çocuklar için değerlendirme süreci duruma göre şekillenebilir.",
     details: [
-      "Çocuk ve ergen danışmanlığında ilk görüşme genellikle yalnızca ebeveynlerle yapılır",
-      "Gizlilik ilkesi ve çalışma çerçevesi baştan netleştirilir",
-      "Sorularınızı sormanız için ayrılmış bir alandır",
+      "Kişinin ve sorunun öyküsü alınır",
+      "Gerekli durumlarda yaşa uygun değerlendirme araçları kullanılabilir",
+      "Çocuklar için aile onayıyla okul ve diğer uzmanlarla iş birliği planlanabilir",
     ],
   },
   {
     step: "02",
-    title: "Değerlendirme",
-    duration: "1 – 3 görüşme",
-    description:
-      "Gelişimsel öykü, aile dinamikleri ve mevcut zorluklar bütüncül biçimde değerlendirilir.",
-    details: [
-      "Gelişim öyküsü ve aile geçmişi alınır",
-      "Gerekli durumlarda yaşa uygun değerlendirme araçları kullanılır",
-      "Aile onayıyla okul ve diğer uzmanlarla iş birliği planlanabilir",
-    ],
-  },
-  {
-    step: "03",
     title: "Danışmanlık Süreci",
     duration: "Haftalık görüşmeler",
     description:
       "Birlikte belirlediğimiz hedefler doğrultusunda düzenli görüşmelerle ilerleriz.",
     details: [
       "Görüşmeler genellikle haftada bir, 45–50 dakikadır",
-      "Çocuk görüşmelerine düzenli ebeveyn görüşmeleri eşlik eder",
+      "Çocuk görüşmelerine düzenli ebeveyn görüşmeleri eşlik edebilir",
       "Süre; ihtiyaca göre belirlenir, süreç boyunca birlikte gözden geçirilir",
     ],
   },
   {
-    step: "04",
+    step: "03",
     title: "Takip ve Geri Bildirim",
     duration: "Süreç boyunca",
     description:
-      "Kazanımların günlük hayata taşınması ve kalıcı olması için düzenli değerlendirme yapılır.",
+      "Kazanımların günlük yaşama taşınması ve kalıcı olması için düzenli değerlendirme yapılabilir.",
     details: [
-      "Belirli aralıklarla ilerleme birlikte gözden geçirilir",
+      "Belirli aralıklarla ilerleme birlikte gözden geçirilebilir",
       "Süreç sonlandırıldıktan sonra takip görüşmeleri planlanabilir",
-      "Evde ve okulda uygulanabilir öneriler paylaşılır",
+      "Evde ve okulda uygulanabilecek öneriler paylaşılabilir",
     ],
   },
 ];

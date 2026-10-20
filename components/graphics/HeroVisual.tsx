@@ -68,24 +68,24 @@ function AbstractIllustration() {
     >
       <defs>
         <linearGradient id="hv-bg" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#F8FAF9" />
-          <stop offset="55%" stopColor="#EDF6F1" />
-          <stop offset="100%" stopColor="#DDEFE6" />
+          <stop offset="0%" stopColor="#F8FBF6" />
+          <stop offset="55%" stopColor="#EFF7E9" />
+          <stop offset="100%" stopColor="#DDEECE" />
         </linearGradient>
         <linearGradient id="hv-arc" x1="0" y1="1" x2="1" y2="0">
-          <stop offset="0%" stopColor="#5B7D6D" />
-          <stop offset="100%" stopColor="#7FAF9A" />
+          <stop offset="0%" stopColor="#597F39" />
+          <stop offset="100%" stopColor="#9BC775" />
         </linearGradient>
         <linearGradient id="hv-core" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0%" stopColor="#FFFFFF" />
-          <stop offset="100%" stopColor="#DDEFE6" />
+          <stop offset="100%" stopColor="#DDEECE" />
         </linearGradient>
       </defs>
 
       <rect width="480" height="520" fill="url(#hv-bg)" />
 
       {/* Yayılan halkalar */}
-      <g stroke="#B8DBC9" fill="none" opacity="0.75">
+      <g stroke="#C0DDA6" fill="none" opacity="0.75">
         <circle cx="240" cy="300" r="196" strokeWidth="1" opacity="0.45" />
         <circle cx="240" cy="300" r="152" strokeWidth="1.2" opacity="0.6" />
         <circle cx="240" cy="300" r="108" strokeWidth="1.4" />
@@ -102,37 +102,37 @@ function AbstractIllustration() {
       <path
         d="M150 322a90 90 0 0 1 180 0"
         fill="none"
-        stroke="#7FAF9A"
+        stroke="#9BC775"
         strokeWidth="12"
         strokeLinecap="round"
         opacity="0.5"
       />
 
       {/* Merkez */}
-      <circle cx="240" cy="316" r="52" fill="url(#hv-core)" stroke="#B8DBC9" strokeWidth="1.5" />
-      <circle cx="240" cy="316" r="20" fill="#7FAF9A" />
+      <circle cx="240" cy="316" r="52" fill="url(#hv-core)" stroke="#C0DDA6" strokeWidth="1.5" />
+      <circle cx="240" cy="316" r="20" fill="#9BC775" />
 
       {/* Büyümeyi temsil eden filiz */}
       <path
         d="M240 264v-46"
-        stroke="#5B7D6D"
+        stroke="#597F39"
         strokeWidth="5"
         strokeLinecap="round"
         opacity="0.85"
       />
       <path
         d="M240 232c-22-4-34-18-34-38 22 0 36 14 34 38Z"
-        fill="#7FAF9A"
+        fill="#9BC775"
         opacity="0.9"
       />
       <path
         d="M240 244c20-6 30-20 30-40-20 1-33 16-30 40Z"
-        fill="#5B7D6D"
+        fill="#597F39"
         opacity="0.75"
       />
 
       {/* Serbest noktalar */}
-      <g fill="#7FAF9A">
+      <g fill="#9BC775">
         <circle cx="86" cy="132" r="8" opacity="0.55" />
         <circle cx="396" cy="164" r="6" opacity="0.45" />
         <circle cx="368" cy="424" r="9" opacity="0.4" />

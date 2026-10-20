@@ -8,17 +8,22 @@
 --------------------------------------------------------------------------- */
 
 @theme {
-  /* Marka paleti */
-  --color-sage-50: #f8faf9;
-  --color-sage-100: #edf6f1;
-  --color-sage-200: #ddefe6;
-  --color-sage-300: #b8dbc9;
-  --color-sage-400: #7faf9a;
-  --color-sage-500: #6b9d87;
-  --color-sage-600: #5b7d6d;
-  --color-sage-700: #4a6759;
-  --color-sage-800: #364c42;
-  --color-sage-900: #24332c;
+  /*
+   * Marka paleti — #9bc775 (sage-400) temel alınarak türetilmiştir.
+   * Koyu basamaklar, beyaz yazıyla WCAG AA eşiğini geçecek şekilde seçildi:
+   * beyaz/600 = 4.65, beyaz/700 = 6.19, 700/beyaz = 6.19.
+   * Metin için 700-800, ikon ve çizgi için 500-600, zemin için 50-200 kullanın.
+   */
+  --color-sage-50: #f8fbf6;
+  --color-sage-100: #eff7e9;
+  --color-sage-200: #ddeece;
+  --color-sage-300: #c0dda6;
+  --color-sage-400: #9bc775;
+  --color-sage-500: #7cb24d;
+  --color-sage-600: #597f39;
+  --color-sage-700: #4a6a2f;
+  --color-sage-800: #374b25;
+  --color-sage-900: #232e19;
 
   /* Metin */
   --color-ink: #1f2937;
@@ -43,7 +48,7 @@
   /* Gölge — yumuşak ve düşük kontrastlı */
   --shadow-soft: 0 1px 2px rgb(31 41 55 / 0.04), 0 8px 24px -12px rgb(31 41 55 / 0.10);
   --shadow-lift: 0 2px 4px rgb(31 41 55 / 0.04), 0 18px 40px -18px rgb(31 41 55 / 0.16);
-  --shadow-ring: 0 0 0 1px rgb(127 175 154 / 0.18);
+  --shadow-ring: 0 0 0 1px rgb(155 199 117 / 0.22);
 
   /* Geçiş */
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
@@ -118,8 +123,8 @@
   /* Yumuşak dekoratif zemin lekesi */
   .bg-mesh {
     background-image:
-      radial-gradient(60rem 32rem at 12% -8%, rgb(221 239 230 / 0.85), transparent 60%),
-      radial-gradient(48rem 28rem at 92% 6%, rgb(221 239 230 / 0.55), transparent 62%);
+      radial-gradient(60rem 32rem at 12% -8%, rgb(221 238 206 / 0.80), transparent 60%),
+      radial-gradient(48rem 28rem at 92% 6%, rgb(221 238 206 / 0.52), transparent 62%);
   }
 
   .text-balance { text-wrap: balance; }

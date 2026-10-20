@@ -78,7 +78,7 @@ export default function AboutPage() {
             <Reveal delay={0.08}>
               <Card className="mt-10">
                 <h2 className="flex items-center gap-2 font-display text-sm font-semibold tracking-[0.12em] text-ink-muted uppercase">
-                  <BookIcon className="size-4 text-sage-500" />
+                  <BookIcon className="size-4 text-sage-600" />
                   Eğitim
                 </h2>
                 <ul className="mt-4 space-y-4">
@@ -97,7 +97,7 @@ export default function AboutPage() {
                   {about.trainings.map((item) => (
                     <li key={item.title} className="flex gap-3 text-sm text-ink-soft">
                       <CheckIcon
-                        className="mt-0.5 size-4 shrink-0 text-sage-500"
+                        className="mt-0.5 size-4 shrink-0 text-sage-600"
                         strokeWidth={2.2}
                       />
                       <span>

@@ -83,7 +83,7 @@ export function Footer() {
                     href={`tel:${contact.phoneHref}`}
                     className="flex items-start gap-3 text-ink-soft transition-colors hover:text-sage-800"
                   >
-                    <PhoneIcon className="mt-0.5 size-4 shrink-0 text-sage-500" />
+                    <PhoneIcon className="mt-0.5 size-4 shrink-0 text-sage-600" />
                     {contact.phone}
                   </a>
                 </li>
@@ -93,12 +93,12 @@ export function Footer() {
                   href={`mailto:${contact.email}`}
                   className="flex items-start gap-3 text-ink-soft transition-colors hover:text-sage-800"
                 >
-                  <MailIcon className="mt-0.5 size-4 shrink-0 text-sage-500" />
+                  <MailIcon className="mt-0.5 size-4 shrink-0 text-sage-600" />
                   {contact.email}
                 </a>
               </li>
               <li className="flex items-start gap-3 text-ink-soft">
-                <MapPinIcon className="mt-0.5 size-4 shrink-0 text-sage-500" />
+                <MapPinIcon className="mt-0.5 size-4 shrink-0 text-sage-600" />
                 <span>
                   {locationLabel}
                   <br />

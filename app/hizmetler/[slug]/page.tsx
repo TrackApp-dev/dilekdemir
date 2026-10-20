@@ -63,7 +63,7 @@ export default async function ServiceDetailPage({ params }: Params) {
       >
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
           <Button href="/randevu" size="lg">
-            Ön Görüşme İçin Randevu Al
+            Randevu Al
           </Button>
           <Button href="/iletisim" variant="secondary" size="lg">
             Soru Sor
@@ -109,14 +109,14 @@ export default async function ServiceDetailPage({ params }: Params) {
             <Reveal delay={0.08}>
               <Card>
                 <h2 className="flex items-center gap-2 font-display text-lg font-semibold">
-                  <SparkleIcon className="size-5 text-sage-500" />
+                  <SparkleIcon className="size-5 text-sage-600" />
                   Süreçten ne bekleyebilirsiniz?
                 </h2>
                 <ul className="mt-5 space-y-3.5">
                   {service.outcomes.map((outcome) => (
                     <li key={outcome} className="flex gap-3 text-sm leading-relaxed text-ink-soft">
                       <CheckIcon
-                        className="mt-0.5 size-4 shrink-0 text-sage-500"
+                        className="mt-0.5 size-4 shrink-0 text-sage-600"
                         strokeWidth={2.2}
                       />
                       <span>{outcome}</span>

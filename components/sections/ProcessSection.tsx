@@ -13,7 +13,7 @@ export function ProcessSection({ tone = "soft" }: { tone?: "soft" | "white" | "d
         description="Danışmanlık belirsiz bir yolculuk değildir. Baştan sona ne yaşayacağınızı bilmeniz, sürecin en önemli parçalarından biridir."
       />
 
-      <ol className="relative mt-16 grid gap-10 lg:grid-cols-4 lg:gap-7">
+      <ol className="relative mx-auto mt-16 grid max-w-5xl gap-10 lg:grid-cols-3 lg:gap-10">
         {/* Masaüstünde adımları birleştiren yatay çizgi */}
         <span
           aria-hidden
@@ -52,7 +52,7 @@ export function ProcessSection({ tone = "soft" }: { tone?: "soft" | "white" | "d
                   {step.details.map((detail) => (
                     <li key={detail} className="flex gap-2.5 text-sm text-ink-soft">
                       <CheckIcon
-                        className="mt-0.5 size-4 shrink-0 text-sage-500"
+                        className="mt-0.5 size-4 shrink-0 text-sage-600"
                         strokeWidth={2.2}
                       />
                       <span>{detail}</span>

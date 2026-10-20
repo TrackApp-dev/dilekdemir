@@ -21,7 +21,7 @@ export default function OpengraphImage() {
           justifyContent: "space-between",
           padding: "78px",
           background:
-            "linear-gradient(135deg, #F8FAF9 0%, #EDF6F1 45%, #DDEFE6 100%)",
+            "linear-gradient(135deg, #F8FBF6 0%, #EFF7E9 45%, #DDEECE 100%)",
           fontFamily: "sans-serif",
         }}
       >
@@ -31,7 +31,7 @@ export default function OpengraphImage() {
               width: 64,
               height: 64,
               borderRadius: 18,
-              background: "#5B7D6D",
+              background: "#597F39",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -46,7 +46,7 @@ export default function OpengraphImage() {
             <span style={{ fontSize: 30, fontWeight: 700, color: "#1F2937" }}>
               {siteConfig.name}
             </span>
-            <span style={{ fontSize: 20, color: "#5B7D6D", letterSpacing: 2 }}>
+            <span style={{ fontSize: 20, color: "#597F39", letterSpacing: 2 }}>
               {siteConfig.role.toUpperCase()}
             </span>
           </div>
@@ -69,8 +69,8 @@ export default function OpengraphImage() {
         </div>
 
         <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
-          <div style={{ width: 56, height: 6, borderRadius: 99, background: "#7FAF9A" }} />
-          <span style={{ fontSize: 24, color: "#5B7D6D" }}>
+          <div style={{ width: 56, height: 6, borderRadius: 99, background: "#9BC775" }} />
+          <span style={{ fontSize: 24, color: "#597F39" }}>
             {siteConfig.url.replace("https://", "")}
           </span>
         </div>

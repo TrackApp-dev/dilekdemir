@@ -1,5 +1,5 @@
 ---
-title: "Çocuğa Telefonu Vermek Onu Sakinleştirir mi? Ebeveynin Duygu Düzenlemesi ve Ekran Kullanımı"
+title: "Ekran Maruziyetinin Çocuğun Sakinleşmesindeki Rolü"
 description: "Ağlayan çocuğa telefon vermek neden kısa vadede işe yarar? Ebeveynin duygu düzenleme becerisi ile çocuğun ekran kullanımına eşlik etme biçimi arasındaki ilişki."
 date: "2026-12-09"
 category: "Ebeveynlik"

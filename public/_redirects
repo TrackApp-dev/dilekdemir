@@ -1,0 +1,6 @@
+# Kaldırılan eski blog yazıları: arama motorlarında kayıtlı adreslerden
+# gelen ziyaretçileri 404 yerine blog sayfasına yönlendirir.
+/blog/cocuklarda-ofke-kontrolu /blog 301
+/blog/dijital-cagda-ebeveynlik /blog 301
+/blog/ergenlik-doneminde-iletisim /blog 301
+/blog/sinav-kaygisiyla-bas-etme /blog 301
